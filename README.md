@@ -13,7 +13,7 @@ A modular Streamlit web application that estimates 3-class diabetes risk (**Non-
 ## Live Demo
 
 <!-- TODO: add live demo link after deployment -->
-> Live deployment URL pending. Run the app locally using the [Installation and Usage](#installation-and-usage) steps below.
+> Live deployment https://diabetesprediction-hasini.streamlit.app/
 
 ---
 
