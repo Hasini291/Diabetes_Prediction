@@ -1,0 +1,18 @@
+# Runtime / Python Version Note:
+# - Original saved_models/final_model.pkl and saved_models/scaler.pkl were trained
+#   with scikit-learn==1.5.2 (recommended runtime: Python 3.11 or 3.12).
+# - Local Round 2 verification environment used Python 3.14.3 with scikit-learn==1.8.0
+#   (used to train saved_models/screening_model.pkl and *_dedup.pkl).
+# - Note: On Python 3.11/3.12 with scikit-learn==1.5.2, adjust numpy/pandas/shap pins
+#   if pip reports wheel/ABI conflicts; or retrain all models under one pinned version.
+
+streamlit==1.57.0
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.5.2
+matplotlib==3.10.9
+joblib==1.5.3
+plotly==7.2.0
+shap==0.54.1
+fpdf2==2.9.0
+pytest==9.2.0
